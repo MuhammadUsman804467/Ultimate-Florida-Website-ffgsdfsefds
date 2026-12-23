@@ -1,0 +1,6 @@
+1. Unzip the project.
+2. Upload every file and folder inside `ultimate-florida-real-estate` to a new GitHub repository.
+3. Import that repository into Vercel.
+4. Deploy using the detected Next.js settings.
+5. After deployment, open every page on desktop and mobile.
+6. Before making the site public, ask Susanna to approve the biography, photos, reviews, phone/email/address, service areas, and any legally required brokerage disclosures.
